@@ -74,8 +74,8 @@ function Portfolio() {
     { img: bestair, title: "Best Air Duct Cleaning Las Vegas", link: "http://vegasairductcleaning.com/", desc: "Redesign Website", category: "redesign" },
     // ================= REACT =================
     { img: mz, title: "Portfolio", link: "https://mazharali.netlify.app/", desc: "React Website", category: "react" },
-    { img: wavecapitallimited, title: "Portfolio", link: "https://wavecapitallimited.com/", desc: "Developed a responsive corporate website using reusable React components and Next.js App Router.", category: "react" },
-    { img: westzanesecurity, title: "Portfolio", link: "https://westzanesecurity.com/", desc: "Developed a content-driven corporate platform for services, products, industries, blogs and careers", category: "react" },
+    { img: wavecapitallimited, title: "Corporate Website", link: "https://wavecapitallimited.com/", desc: "Developed a responsive corporate website using reusable React components and Next.js App Router.", category: "react" },
+    { img: westzanesecurity, title: "Content-driven Corporate Platform", link: "https://westzanesecurity.com/", desc: "Developed a content-driven corporate platform for services, products, industries, blogs and careers", category: "react" },
     { img: americannaturalprocessors, title: "Americannatural", link: "https://americannatural.netlify.app", desc: "React Website", category: "react" },
     // ================= HTML =================
     { img: elizabethhearn, title: "Elizabeth Hearn", link: "https://sampledemo.wp.urdemo.website/elizabethhearn/", desc: "Psychotherapy, Counselling, Spirituality & Creative Writing", category: "html" },
