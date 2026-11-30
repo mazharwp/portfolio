@@ -33,7 +33,10 @@ function About() {
                     <p>Phone : <span>+91 9643199638, 8181810302</span></p>
                   </div>
                   <div className="info-item padd-15">
-                    <p>City : <span>Noida</span></p>
+                    <p>Location: <span>Delhi, India </span></p>
+                  </div>
+                  <div className="info-item padd-15">
+                    <p>Company Location: <span>Noida, Uttar Pradesh</span></p>
                   </div>
                 </div>
                 <div className="row">
