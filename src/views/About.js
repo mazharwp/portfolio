@@ -46,9 +46,13 @@ function About() {
               </div>
               <div className="skills padd-15">
                 <div className="row">
+                   <div className="skill-item padd-15">
+                    <h5>React</h5>
+                    <div className="progress"><div className="progress-in" style={{width: '92%'}}></div><div className="skill-percent">80%</div></div>
+                  </div>
                   <div className="skill-item padd-15">
                     <h5>PHP / WordPress</h5>
-                    <div className="progress"><div className="progress-in" style={{width: '92%'}}></div><div className="skill-percent">92%</div></div>
+                    <div className="progress"><div className="progress-in" style={{width: '92%'}}></div><div className="skill-percent">90%</div></div>
                   </div>
                   <div className="skill-item padd-15">
                     <h5>Theme & Plugin Dev</h5>
