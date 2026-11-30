@@ -33,6 +33,8 @@ import sonoranfleetcare from '../assets/images/sonoranfleetcare.png';
 import tendrepress from '../assets/images/tendrepress.webp';
 import thehonestxchange from '../assets/images/thehonestxchange.png';
 import vegasairductcleaning from '../assets/images/vegasairductcleaning.png';
+import wavecapitallimited from '../assets/images/wavecapitallimited.webp';
+import westzanesecurity from '../assets/images/westzanesecurity.webp';
 
 function Portfolio() {
 
@@ -72,6 +74,8 @@ function Portfolio() {
     { img: bestair, title: "Best Air Duct Cleaning Las Vegas", link: "http://vegasairductcleaning.com/", desc: "Redesign Website", category: "redesign" },
     // ================= REACT =================
     { img: mz, title: "Portfolio", link: "https://mazharali.netlify.app/", desc: "React Website", category: "react" },
+    { img: wavecapitallimited, title: "Portfolio", link: "https://wavecapitallimited.com/", desc: "Developed a responsive corporate website using reusable React components and Next.js App Router.", category: "react" },
+    { img: westzanesecurity, title: "Portfolio", link: "https://westzanesecurity.com/", desc: "Developed a content-driven corporate platform for services, products, industries, blogs and careers", category: "react" },
     { img: americannaturalprocessors, title: "Americannatural", link: "https://americannatural.netlify.app", desc: "React Website", category: "react" },
     // ================= HTML =================
     { img: elizabethhearn, title: "Elizabeth Hearn", link: "https://sampledemo.wp.urdemo.website/elizabethhearn/", desc: "Psychotherapy, Counselling, Spirituality & Creative Writing", category: "html" },
