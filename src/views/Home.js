@@ -53,8 +53,8 @@ function Home() {
         </p>
 
         <a
-          href="/mz_resume.doc"
-          download="Mazhar_Ali_Resume.doc"
+          href="/mz_resume.pdf"
+          download="Mazhar_Ali_Resume.pdf"
           className="btn"
         >
           Download CV
