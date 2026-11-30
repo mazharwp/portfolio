@@ -30,7 +30,7 @@ function About() {
                     <p>Degree : <span>B.Tech. Computer Science and Engineering</span></p>
                   </div>
                   <div className="info-item padd-15">
-                    <p>Phone : <span>+91 8181810302</span></p>
+                    <p>Phone : <span>+91 9643199638, 8181810302</span></p>
                   </div>
                   <div className="info-item padd-15">
                     <p>City : <span>Noida</span></p>
