@@ -28,24 +28,51 @@ function Home() {
   }, []); // Empty dependency array ensures it runs once on mount
 
   return (
-    <section className="home active section" id="home">
-      <div className="container">
-        <div className="row">
-          <div className="home-info padd-15">
-            <h3 className="hello">Hello, my name is <span className="name">Mazhar Ali</span></h3>
-            <h3 className="my-profession">
-              I'm a <span className="typing" ref={typingRef}></span>
-              <span className="typed-cursor" aria-hidden="true">|</span>
-            </h3>
-            <p>I build high-performing, SEO-friendly WordPress websites and custom plugins tailored to client goals. Expert in WooCommerce, ACF, and theme development.</p>
-            <a href="/mz_resume.doc" download="Mazhar_Ali_Resume.doc" className="btn">Download CV</a>
-          </div>
-          <div className="home-img padd-15">
-            <Image src={mazharImage} alt="Mazhar Ali" preload style={{ width: 'auto' }} />
-          </div>
-        </div>
+    
+<section className="home active section" id="home">
+  <div className="container">
+    <div className="row">
+      <div className="home-info padd-15">
+        <h3 className="hello">
+          Hello, my name is <span className="name">Mazhar Ali</span>
+        </h3>
+
+        <h3 className="my-profession">
+          I'm a <span className="typing" ref={typingRef}></span>
+          <span className="typed-cursor" aria-hidden="true">|</span>
+        </h3>
+
+        <p>
+          I'm a passionate Web Developer specializing in PHP, WordPress,
+          React.js, and Next.js. I build modern, responsive, and
+          high-performance websites and web applications with a strong
+          focus on user experience, clean code, and SEO optimization.
+          From custom WordPress themes and plugins to dynamic React and
+          Next.js applications, I deliver scalable solutions tailored
+          to business needs.
+        </p>
+
+        <a
+          href="/mz_resume.doc"
+          download="Mazhar_Ali_Resume.doc"
+          className="btn"
+        >
+          Download CV
+        </a>
       </div>
-    </section>
+
+      <div className="home-img padd-15">
+        <Image
+          src={mazharImage}
+          alt="Mazhar Ali - Web Developer"
+          preload
+          style={{ width: 'auto' }}
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
   );
 }
 
