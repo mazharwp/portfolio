@@ -10,7 +10,7 @@ function Home() {
 
   useEffect(() => {
     const options = {
-      strings: ["", "Web Developer", "Wordpress Developer", "Web Designer"], // Updated strings
+      strings: ["", "Full Stack Web Developer", "React.js Developer","Next.js Developer","Frontend Developer","Web Developer", "Wordpress Developer","WooCommerce Developer", "Web Designer"], // Updated strings
       typeSpeed: 100,
       backSpeed: 60,
       loop: true,
