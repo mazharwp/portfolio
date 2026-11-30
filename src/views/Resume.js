@@ -503,8 +503,8 @@ const Resume = () => {
         {/* DOWNLOAD RESUME */}
         <div className="download-section">
           <a
-            href="/Mazhar_Ali_Frontend_Developer_Resume.pdf"
-            download="Mazhar_Ali_Frontend_Developer_Resume.pdf"
+            href="/mz_resume.pdf"
+            download="Mazhar_Ali_Resume.pdf"
             className="btn"
           >
             Download CV
