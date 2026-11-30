@@ -13,8 +13,8 @@ function About() {
           <div className="about-content padd-15">
             <div className="row">
               <div className="about-text padd-15">
-                <h3>I'm Mazhar and <span>WP Developer</span></h3>
-                <p>With over 5 years of hands-on experience, I specialize in building responsive WordPress websites from scratch, optimizing site speed, and developing custom plugins and themes. Whether you need a business site, blog, or eCommerce store, I can build it to match your goals using clean and scalable code.</p>
+                <h3>I'm Mazhar and <span>Full Stack Web Developer</span></h3>
+                <p>React Frontend Developer with 9+ years of overall web development experience, including 4+ years of React.js and Next.js frontend development and 5 years of PHP, WordPress and WooCommerce development. Experienced in building responsive, component-based web applications, reusable UI components, multi-page interfaces, dashboards, protected routes and API integrations. Skilled in React Hooks, React Router, Next.js App Router, REST APIs and headless WordPress. Proven ability to deliver client websites and collaborate through requirements, development, testing, deployment and ongoing support.</p>
               </div>
             </div>
             <div className="row">
